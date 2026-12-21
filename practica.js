@@ -1,7 +1,7 @@
 alert("Esto es JavaScript");
 
 document.write("Cabecera del documento <br>")
-alert("esto va en la 1ª línea,\n y esto va en la 2ª línea");
+alert("esto va en la 1ª línea,\ny esto va en la 2ª línea");
 
 var edad = 17;
 var saludo = "Tengo 17 años";
